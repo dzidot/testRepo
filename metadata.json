@@ -1,0 +1,6 @@
+{
+  "name": "Wander Bliss",
+  "description": "Curated offbeat South India expeditions across Kerala, Karnataka, Tamil Nadu, and Andhra Pradesh — small-group journeys to secret waterfalls, misty tea estates, and forest jeep trails.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
